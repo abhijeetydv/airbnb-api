@@ -6,8 +6,6 @@
 
 This application provides backend APIs for a hotel management system, including inventory management, booking flow, user authentication, and hotel browsing.
 
-![Image](https://github.com/user-attachments/assets/585136d9-05b5-4832-ad37-0a47d4678433)
-
 ## Tech Stack
 
 - **Java 21** with **Spring Boot 3.4.2**
@@ -114,10 +112,6 @@ docker run -p 8080:8080 --env-file .env airbnb-api
 
 ### Webhook
 - **POST** `/webhook/payment` - Capture payments
-
-## Schema
-
-![Image](https://github.com/user-attachments/assets/bc209296-e0f2-48f9-a7ae-65d084e4cb6c)
 
 ## License
 
