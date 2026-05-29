@@ -15,9 +15,9 @@ public class SwaggerConfig {
     public OpenAPI customOpenAPI() {
         return new OpenAPI()
                 .info(new Info()
-                        .title("Airbnb API")
+                        .title("Centralized Hotel Inventory and Booking Management System")
                         .version("1.0")
-                        .description("API documentation for the Airbnb Backend clone application, Created By Abhijeet Yadav"))
+                        .description("API documentation for the Centralized Hotel Inventory and Booking Management System application, Created By Abhijeet Yadav"))
                         .addSecurityItem(new SecurityRequirement().addList("BearerAuth"))
                         .components(new Components()
                                 .addSecuritySchemes("BearerAuth",
